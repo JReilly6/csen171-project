@@ -1,8 +1,8 @@
 # csen171-project
 Ruby project for CSEN171, Group 6
 ## How to Run
-Install the three ruby files and ensure they are in the same folder, then cd into that folder. 
-### MacOS:
+cd into the src folder and type ls to ensure that main.rb, task_manager.rb, and database.rb are all in the same directory
+### macOS
 On MacOS run these commands in terminal. After running step 4, make sure that the version for Ruby
 is at least 3.0+ since otherwise case/in doesn't work.
 1. brew install ruby
@@ -11,3 +11,14 @@ is at least 3.0+ since otherwise case/in doesn't work.
 4. ruby -v
 5. gem install sqlite3
 6. ruby main.rb
+### Windows
+1. Navigate to https://rubyinstaller.org/downloads/.
+2. Download a Ruby+Devkit installer for your system architecture (typically x64).
+3. Run the installer and ensure that "Add Ruby executables to your PATH" is selected.
+4. Complete the MSYS2 development toolchain installation when prompted.
+5. Open a new Command Prompt or PowerShell window.
+6. Navigate to the folder containing the three Ruby files.
+7. Run ruby -v to verify that the installed Ruby version is at least 3.0.
+8. Run gem install sqlite3 to install the required dependency.
+9. Run ruby main.rb to start the program.
+
