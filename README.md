@@ -1,7 +1,12 @@
 # csen171-project
 Ruby project for CSEN171, Group 6
 ## How to Run
-cd into the src folder and type ls to ensure that main.rb, task_manager.rb, and database.rb are all in the same directory
+Open a terminal and navigate to the src folder using cd. Ensure that main.rb, task_manager.rb, and database.rb are all in the same directory.
+### Requirements
+Ruby 3.0 or newer (required for case/in pattern matching).
+SQLite3 Ruby gem.
+RubyGems (included with standard Ruby installations).
+No compilation is necessary because Ruby is an interpreted language
 ### macOS
 On MacOS run these commands in terminal. After running step 4, make sure that the version for Ruby
 is at least 3.0+ since otherwise case/in doesn't work.
@@ -39,5 +44,4 @@ Once the program starts, the user can enter the following commands:
 | list | Display all tasks. |
 | help | Display available commands. |
 | exit | Terminate the program. |
-
 The SQLite database file (tasks.db) is automatically generated in the current working directory when the program is first executed. Tasks are stored persistently and remain available after the program terminates. No manual database setup or separate database server is required.
