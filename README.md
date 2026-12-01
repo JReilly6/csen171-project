@@ -28,3 +28,16 @@ is at least 3.0+ since otherwise case/in doesn't work.
 4. ruby -v
 5. gem install sqlite3 --user-install
 6. ruby main.rb
+If the package manager installs a Ruby version older than 3.0, install a newer version of Ruby using a version manager such as rbenv.
+### Running the Program
+Once the program starts, the user can enter the following commands:
+| Command | Description |
+| -------- | -------- |
+| add <task name> | Add a new task to the database. |
+| complete <task id> | Mark a task as completed. |
+| remove <task id> | Remove a task from the database. |
+| list | Display all tasks. |
+| help | Display available commands. |
+| exit | Terminate the program. |
+
+The SQLite database file (tasks.db) is automatically generated in the current working directory when the program is first executed. Tasks are stored persistently and remain available after the program terminates. No manual database setup or separate database server is required.
