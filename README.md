@@ -21,4 +21,10 @@ is at least 3.0+ since otherwise case/in doesn't work.
 7. Run ruby -v to verify that the installed Ruby version is at least 3.0.
 8. Run gem install sqlite3 to install the required dependency.
 9. Run ruby main.rb to start the program.
-
+### Linux (Ubuntu/Debian)
+1. Run the following commands in the terminal. After step 3, ensure that the installed Ruby version is at least 3.0.
+2. sudo apt update
+3. sudo apt install ruby-full build-essential libsqlite3-dev
+4. ruby -v
+5. gem install sqlite3 --user-install
+6. ruby main.rb
