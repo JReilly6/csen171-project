@@ -44,4 +44,5 @@ Once the program starts, the user can enter the following commands:
 | list | Display all tasks. |
 | help | Display available commands. |
 | exit | Terminate the program. |
+
 The SQLite database file (tasks.db) is automatically generated in the current working directory when the program is first executed. Tasks are stored persistently and remain available after the program terminates. No manual database setup or separate database server is required.
